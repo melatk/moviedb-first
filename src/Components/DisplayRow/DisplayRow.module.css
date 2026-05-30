@@ -1,0 +1,11 @@
+.mainwrapper{
+    padding-left: 2%;
+    background-color: black;
+}
+.mainwrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;   /* reduce this */
+  background: #141414;
+  padding-bottom: 80px;
+}

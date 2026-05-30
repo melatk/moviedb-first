@@ -1,0 +1,25 @@
+.slideShow {
+  margin-bottom: 10px;
+}
+
+.slideTitle {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding-left: 20px;
+}
+
+.swiper {
+  padding: 10px 20px; /* smaller padding */
+  overflow: visible;
+}
+
+.swiper-slide {
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide:hover {
+  transform: scale(1.1);
+  z-index: 10;
+}

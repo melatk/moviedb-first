@@ -1,0 +1,242 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.scrolled {
+    background-color: black;
+}
+
+.logo {
+    width:100px;
+}
+
+.leftSection {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navLink {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+.navLink:hover{
+    color:#b3b3b3;
+}
+
+.rightSection{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    flex-shrink:0;
+}
+
+.searchContainer{
+    display:flex;
+    align-items:center;
+}
+
+.searchButton{
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+  padding: 4px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+.searchButton:hover{
+    color:#b3b3b0;
+    
+}
+.searchInput{
+background-color: rgba(255, 255, 255, 0.1);
+border-radius:4px;
+font-size:14px;
+width:200px;
+transition:all 0.3s ease;
+}
+.searchInput:focus{
+    outline:none;
+    background-color:rgba(0,0,0,0.5);
+    border-color:#f5f5f1;
+}
+.searchInput::placeholder{
+    color:#808080;
+}
+
+.iconButton{
+    position:relative;
+    background: none;
+    border: none;
+    color:#f5f5f1;
+    cursor:pointer;
+    padding:4px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+.iconButton:hover{
+    color:#b3b3b0;
+}
+.notificationBadge {
+    position :absolute;
+    top: 2px;
+    right:2px;
+    width:16px;
+    background-color:#e50914;
+    border-radius: 50%;
+}
+.profilecontainer{
+    position: relative;
+}
+
+.profileButton{
+    background:none;
+    border:none;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#f5f5f1;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius:4px;
+    transition:all 0.3s ease;
+}
+.profileButton:hover{
+    background-color:rgba(255, 255, 255, 0.1);
+}
+.profileAvatar{
+    width:32px;
+    height:32px;
+    background-color: #564d4d;
+    border-radius:4px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#f5f5f1;
+    font-size: 16px;
+
+}
+.profileMenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    background-color: #141414;
+    border: 1px solid #333;
+    border-radius: 4px;
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0;
+}
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.menuItem{
+    display:block;
+    padding:12px 16px;
+    color:white;
+    text-decoration:none;
+}
+.menuItem:hover{
+    background-color:rgba(255,255,255,0.1);
+}
+
+.profileMenuDivider{
+    border: none;
+    border-top: 1px solid #404040;
+    margin: 8px 0;
+    width: 100%;
+}
+
+
+.signOutButton{
+    width:100%;
+    background:none;
+    border:none;
+    color:white;
+    text-align:left;
+    padding:12px 16px;
+    cursor:pointer;
+}
+.signOutButton:hover{
+    background-color:rgba(255,255,255,0.1);
+}
+ /*Responsive*/
+ @media (max-width:1024px){
+    .container{
+        padding:0 24px;
+        gap:24px;
+    }
+    .nav{
+        gap:16px;
+    }
+    .navLink{
+        font-size:13px;
+    }
+    .searchInput{
+        width:150px;
+    }
+ }
+ @media(max-width:768px){
+    .container{
+        padding:0 16px;
+        gap:16px;
+    }
+    .log{
+        width:80px;
+    }
+    .searchInput{
+        width:120px;
+    }
+    .rightSection{
+        gap:16px;
+    }
+ }
+ @media(max-width:480px){
+    .container{
+        padding:0 12px;
+            }
+            .logo{
+                width:70px;
+            }
+            .searchInput{
+                width:100px;
+                font-size:12px;
+                padding:6px 12px;
+            }
+            .rightSection{
+                gap:12px;
+            }
+ }

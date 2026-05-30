@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: #141414;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* DO NOT use flex yet */
+.appContainer {
+  width: 100%;
+}
